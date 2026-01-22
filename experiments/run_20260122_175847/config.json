@@ -1,0 +1,9 @@
+{
+    "n_classes": 150,
+    "img_height": 256,
+    "img_width": 256,
+    "batch_size": 2,
+    "epochs": 20,
+    "optimizer": "adam",
+    "notes": "6000 img train 600 val"
+}
