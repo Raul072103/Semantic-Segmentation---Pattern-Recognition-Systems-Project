@@ -1,0 +1,9 @@
+{
+    "n_classes": 150,
+    "img_height": 128,
+    "img_width": 128,
+    "batch_size": 16,
+    "epochs": 20,
+    "optimizer": "adam",
+    "notes": "6000 img train 600 val no dropout layers adam optimizer double layers"
+}
